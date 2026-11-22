@@ -95,30 +95,6 @@
 
 ---
 
-## 📌 Featured Projects
-
-<!-- Replace the repository names below with your actual best projects -->
-
-<p align="center">
-  <a href="https://github.com/indraajit">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=indraajit&repo=YOUR_PROJECT_1&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/indraajit">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=indraajit&repo=YOUR_PROJECT_2&theme=tokyonight&hide_border=true" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/indraajit">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=indraajit&repo=YOUR_PROJECT_3&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/indraajit">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=indraajit&repo=YOUR_PROJECT_4&theme=tokyonight&hide_border=true" />
-  </a>
-</p>
-
----
-
 ## 💻 GitHub Repository Statistics
 
 <p align="center">
@@ -126,16 +102,6 @@
   <img src="https://img.shields.io/github/stars/indraajit/indraajit?label=Profile%20Repo%20Stars&color=yellow&logo=github&style=for-the-badge" />
   <img src="https://img.shields.io/github/followers/indraajit?label=Followers&color=green&logo=github&style=for-the-badge" />
 </p>
-
----
-
-## 🐍 Watch My Contributions Get Eaten!
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/indraajit/indraajit/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" />
-</p>
-
----
 
 ## ✨ Random Developer Quote
 
