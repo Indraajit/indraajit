@@ -87,15 +87,6 @@
 
 ---
 
-
-## 📅 Contribution Calendar
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/00FF00/indraajit" alt="Indra Ajit's GitHub Contribution Calendar" />
-</p>
-
----
-
 ## 💻 GitHub Repository Statistics
 
 <p align="center">
