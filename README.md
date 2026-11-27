@@ -63,12 +63,6 @@
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=indraajit&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" />
 </p>
 
-## 🏆 GitHub Achievements
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=indraajit&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=2&column=4" />
-</p>
-
 ---
 
 ## 🔥 Contribution Streak
